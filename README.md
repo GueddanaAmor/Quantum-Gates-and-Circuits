@@ -11,14 +11,17 @@ This private repository contains simulation notebooks accompanying the book
 - **Appendix B** – Exercises & practical notebooks  
 - **Chapters 7–12** – Advanced quantum algorithms (FRQI, Shor’s, etc.)
 
+Each notebook corresponds to a section or concept covered in the book. Folder names match book chapter titles for clarity.
+
 ---
 
 ## ⚙️ Requirements
 
-- [Qiskit](https://qiskit.org) >= 2.0  
 - Python >= 3.8  
+- [Qiskit](https://qiskit.org) >= 2.0  
 - Jupyter Notebook or JupyterLab
 
-Install with:
+Install required packages using:
+
 ```bash
 pip install qiskit jupyterlab
