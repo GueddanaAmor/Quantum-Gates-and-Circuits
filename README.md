@@ -1,16 +1,15 @@
 # Quantum Gates and Quantum Circuits (SPIE 2025)
 
 This private repository contains simulation notebooks accompanying the book  
-**"Quantum Logic Gates and Circuits: An Introduction"** by **Dr. Amor Gueddana and Prof. Vasudevan Lakshminarayanan**, to be published by SPIE.
+**"Quantum Logic Gates and Circuits: An Introduction"** by **Dr. Amor Gueddana and Prof. Vasudevan Lakshminarayanan**, to be published by SPIE (2025).
 
 ---
 
 ## 📚 Contents
 
-- **Appendix A** – Qiskit circuit design & gate basics  
-- **Appendix B** – Exercises & practical notebooks  
-- **Chapters 7–12** – Advanced quantum algorithms (FRQI, Shor’s, etc.)
-
+- **Appendix A** – Basic elements for Qiskit 
+- **Appendix B** – Qiskit code examples referenced in the chapters  
+  
 Each notebook corresponds to a section or concept covered in the book. Folder names match book chapter titles for clarity.
 
 ---
@@ -24,4 +23,7 @@ Each notebook corresponds to a section or concept covered in the book. Folder na
 Install required packages using:
 
 ```bash
-pip install qiskit jupyterlab
+pip install qiskit
+pip install qiskit-ibm-runtime
+pip install qiskit[visualization]
+pip install jupyter
