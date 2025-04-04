@@ -19,7 +19,7 @@ Each notebook corresponds to a section or concept covered in the book. Folder na
 - Python >= 3.13.2  
 - [Qiskit](https://qiskit.org) >= 2.0.0  
 - Jupyter Notebook
-- 
+  
 Install required packages using:
 
 ```bash
