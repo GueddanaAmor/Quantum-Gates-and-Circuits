@@ -17,13 +17,13 @@ Each notebook corresponds to a section or concept covered in the book. Folder na
 ## ⚙️ Requirements
 
 - Python >= 3.13.2  
-- [Qiskit](https://qiskit.org) >= 2.0.0  
+- [Qiskit](https://qiskit.org) >= 2.1.2 
 - Jupyter Notebook
   
 Install required packages using:
 
 ```bash
 pip install qiskit
-pip install qiskit-ibm-runtime
 pip install qiskit[visualization]
 pip install jupyter
+pip install -U qiskit-ibm-runtime
