@@ -21,11 +21,6 @@ Folder names mirror the chapter structure for clarity and ease of navigation.
 - [Qiskit](https://qiskit.org) >= 2.1.2  
 - Jupyter Notebook  
 
-Install the required packages using:
-
-```bash
-pip install qiskit qiskit[visualization] jupyter -U qiskit-ibm-runtime
-
 📖 License
 
 This project is licensed under the MIT License
@@ -41,3 +36,10 @@ Two important tips:
 - Make sure you **upload `qr-code.png`** to the **root** of the repo (same place as `README.md`).
 - If you edit on GitHub, click **Preview** to confirm you see the “Access via QR Code” section and the image.
 
+
+
+
+Install the required packages using:
+
+```bash
+pip install qiskit qiskit[visualization] jupyter -U qiskit-ibm-runtime
