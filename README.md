@@ -25,3 +25,9 @@ Install the required packages using:
 
 ```bash
 pip install qiskit qiskit[visualization] jupyter -U qiskit-ibm-runtime
+
+## 🔗 Access via QR Code
+
+Readers of the book can directly access this repository by scanning the QR code below:
+
+![QR Code to GitHub Repository](qr-code.png)
