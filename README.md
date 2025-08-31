@@ -25,3 +25,19 @@ Install the required packages using:
 
 ```bash
 pip install qiskit qiskit[visualization] jupyter -U qiskit-ibm-runtime
+
+📖 License
+
+This project is licensed under the MIT License
+.
+© 2025 Amor Gueddana and Vasudevan Lakshminarayanan
+
+🔗 Access via QR Code
+
+Readers of the book can directly access this repository by scanning the QR code below:
+----- END README.md -----
+
+Two important tips:
+- Make sure you **upload `qr-code.png`** to the **root** of the repo (same place as `README.md`).
+- If you edit on GitHub, click **Preview** to confirm you see the “Access via QR Code” section and the image.
+
