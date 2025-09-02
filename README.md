@@ -1,6 +1,6 @@
 <div align="center">
 
-# Quantum Gates and Circuits (SPIE 2025)
+# Quantum Gates and Circuits: An Introduction
 
 This repository contains the simulation notebooks accompanying the book  
 **Quantum Gates and Circuits: An Introduction**  
