@@ -41,3 +41,10 @@ Scan the QR code below:
 This project is released under the [MIT License](LICENSE).  
 You are free to use, share, and modify the code with attribution.
 
+## 🙏 Acknowledgments
+
+This repository is part of the educational material accompanying
+Quantum Gates and Circuits: An Introduction (SPIE Press, 2025).
+We thank all reviewers and the SPIE team for their meticulous feedback,
+which helped us improve the clarity and quality of the material.
+
