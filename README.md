@@ -30,7 +30,8 @@ pip install "qiskit" "qiskit[visualization]" "jupyter" -U qiskit-ibm-runtime
 
 ```
 
-🔗 Access the Code
+## 🔗 Access the Code
+
 Scan the QR code below:
 
 [![QR Code](qr-code.png)](https://github.com/GueddanaAmor/Quantum-Gates-and-Circuits)
