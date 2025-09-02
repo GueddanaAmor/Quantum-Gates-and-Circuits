@@ -34,5 +34,5 @@ pip install "qiskit" "qiskit[visualization]" "jupyter" -U qiskit-ibm-runtime
 
 All notebooks and examples referenced in the book are available in this repository.
 To simplify access, scan the QR code below, which points directly to this GitHub project:
-All notebooks and examples referenced in the book are available in this repository.
-To simplify access, scan the QR code below, which points directly to this GitHub project:
+[![QR Code](qr-code.png)](https://github.com/GueddanaAmor/Quantum-Gates-and-Circuits)
+
