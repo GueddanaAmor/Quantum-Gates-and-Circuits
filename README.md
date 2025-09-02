@@ -36,3 +36,8 @@ Scan the QR code below:
 
 [![QR Code](qr-code.png)](https://github.com/GueddanaAmor/Quantum-Gates-and-Circuits)
 
+## 📄 License
+
+This project is released under the MIT License.
+You are free to use, share, and modify the code with attribution.
+
