@@ -3,8 +3,10 @@
 # Quantum Gates and Circuits: An Introduction
 
 This repository contains the simulation notebooks accompanying the book  
-*"_Quantum Gates and Circuits: An Introduction_"* 
+**"_Quantum Gates and Circuits: An Introduction_"** 
+
 by **Dr. Amor Gueddana** and **Prof. Vasudevan Lakshminarayanan**,  
+
 to be published by **SPIE Press (2025)**.
 
 </div>
