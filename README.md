@@ -27,3 +27,8 @@ Install the required packages with:
 
 ```bash
 pip install "qiskit" "qiskit[visualization]" "jupyter" -U qiskit-ibm-runtime
+
+## 🔗 Access the Code
+
+All notebooks and examples referenced in the book are available in this repository.
+To simplify access, scan the QR code below, which points directly to this GitHub project:
