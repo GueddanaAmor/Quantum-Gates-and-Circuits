@@ -38,6 +38,6 @@ Scan the QR code below:
 
 ## 📄 License
 
-This project is released under the MIT License.
+This project is released under the [MIT License](LICENSE).  
 You are free to use, share, and modify the code with attribution.
 
