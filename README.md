@@ -1,7 +1,9 @@
 # Quantum Gates and Circuits (SPIE 2025)
 
 This repository contains the simulation notebooks accompanying the book  
-**"Quantum Gates and Circuits: An Introduction"** by **Dr. Amor Gueddana** and **Prof. Vasudevan Lakshminarayanan**, to be published by **SPIE Press (2025)**.
+**_Quantum Gates and Circuits: An Introduction_**  
+by **Dr. Amor Gueddana** and **Prof. Vasudevan Lakshminarayanan**,  
+to be published by **SPIE Press (2025)**.
 
 ---
 
@@ -21,7 +23,7 @@ Folder names mirror the chapter structure for clarity and ease of navigation.
 - [Qiskit](https://qiskit.org) >= 2.1.2  
 - Jupyter Notebook  
 
-Install the required packages using:
+Install the required packages with:
 
 ```bash
-pip install qiskit qiskit[visualization] jupyter -U qiskit-ibm-runtime
+pip install "qiskit" "qiskit[visualization]" "jupyter" -U qiskit-ibm-runtime
