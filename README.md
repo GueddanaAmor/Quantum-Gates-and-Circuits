@@ -3,7 +3,7 @@
 # Quantum Gates and Circuits (SPIE 2025)
 
 This repository contains the simulation notebooks accompanying the book  
-**_Quantum Gates and Circuits: An Introduction_**  
+**Quantum Gates and Circuits: An Introduction**  
 by **Dr. Amor Gueddana** and **Prof. Vasudevan Lakshminarayanan**,  
 to be published by **SPIE Press (2025)**.
 
