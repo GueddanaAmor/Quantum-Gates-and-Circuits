@@ -28,7 +28,7 @@ Install the required packages with:
 ```bash
 pip install "qiskit" "qiskit[visualization]" "jupyter" -U qiskit-ibm-runtime
 
-````markdown
+```
 
 🔗 Access the Code
 
