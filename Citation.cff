@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+
+message: "If you use the notebooks or simulations in this repository, please cite the accompanying book."
+
+title: "Quantum Gates and Circuits: An Introduction"
+
+type: software
+
+authors:
+  - family-names: Gueddana
+    given-names: Amor
+  - family-names: Lakshminarayanan
+    given-names: Vasudevan
+
+repository-code: "https://github.com/GueddanaAmor/Quantum-Gates-and-Circuits"
+
+license: MIT
+
+date-released: 2026-01-01
+
+preferred-citation:
+  type: book
+  title: "Quantum Gates and Circuits: An Introduction"
+
+  authors:
+    - family-names: Gueddana
+      given-names: Amor
+    - family-names: Lakshminarayanan
+      given-names: Vasudevan
+
+  publisher:
+    name: SPIE Press
+
+  year: 2026
+
+  # Uncomment these once available
+
+  # doi: "10.xxxx/xxxxxxxx"
+  # isbn: "978-1-5106-xxxx-x"
