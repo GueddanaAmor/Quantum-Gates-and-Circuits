@@ -2,13 +2,13 @@
 
 # Quantum Gates and Circuits: An Introduction
 
-This repository contains the simulation notebooks accompanying the book  
+This repository contains the Jupyter notebooks accompanying the book
 
-**"_Quantum Gates and Circuits: An Introduction_"** 
+**_Quantum Gates and Circuits: An Introduction_**
 
-by **Dr. Amor Gueddana** and **Prof. Vasudevan Lakshminarayanan**,  
+by **Dr. Amor Gueddana** and **Prof. Vasudevan Lakshminarayanan**,
 
-to be published by **SPIE Press (2026)**.
+published by **SPIE Press (2026)**.
 
 </div>
 
@@ -16,43 +16,50 @@ to be published by **SPIE Press (2026)**.
 
 ## 📚 Contents
 
-- **Appendix A** – Fundamental Qiskit elements  
-- **Appendix B** – Qiskit code examples referenced in the chapters
-- **Appendix C** – Python simulations supporting the examples in the Book
+- **Appendix A** – Fundamental Qiskit concepts and examples
+- **Appendix B** – Qiskit implementations referenced throughout the book
+- **Appendix C** – Python simulations supporting the examples presented in the book
 
-Each notebook corresponds to a concept or section covered in the book.  
-Folder names mirror the chapter structure for clarity and ease of navigation.
+Each notebook corresponds to a concept or example discussed in the book.
+The directory structure follows the organization of the chapters for easy navigation.
 
 ---
 
 ## ⚙️ Requirements
 
-- Python == 3.13.2  
-- [Qiskit](https://qiskit.org) >= 2.3.0 
-- Jupyter Notebook  
+- Python 3.13.2
+- [Qiskit](https://qiskit.org) 2.3.0 or later
+- Jupyter Notebook
 
 Install the required packages with:
 
 ```bash
-pip install "qiskit" "qiskit[visualization]" "jupyter" -U qiskit-ibm-runtime
-
+pip install -U qiskit qiskit-ibm-runtime "qiskit[visualization]" jupyter
 ```
+
+---
 
 ## 🔗 Access the Code
 
-Scan the QR code below:
+Scan the QR code below or visit the repository directly:
 
 [![QR Code](qr-code.png)](https://github.com/GueddanaAmor/Quantum-Gates-and-Circuits)
 
+---
+
 ## 📄 License
 
-This project is released under the [MIT License](LICENSE).  
-You are free to use, share, and modify the code with attribution.
+This project is distributed under the **MIT License**.
+You are free to use, modify, and redistribute the code, provided that the original copyright
+notice and license are retained.
+
+See the [LICENSE](LICENSE) file for details.
+
+---
 
 ## 🙏 Acknowledgments
 
-This repository is part of the educational material accompanying
-Quantum Gates and Circuits: An Introduction (SPIE Press, 2025).
-We thank all reviewers and the SPIE team for their meticulous feedback,
-which helped us improve the clarity and quality of the material.
+This repository accompanies the book **_Quantum Gates and Circuits: An Introduction_**
+published by **SPIE Press (2026)**.
 
+The authors gratefully acknowledge the valuable comments and suggestions provided by the reviewers and the SPIE Press editorial team, whose feedback significantly contributed to improving the clarity, accuracy, and pedagogical quality of the book.
