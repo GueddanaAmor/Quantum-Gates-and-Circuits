@@ -20,39 +20,42 @@ The repository is organized according to the three computational appendices of t
 
 ## Appendix A – Fundamental Qiskit Elements
 
-Introduces the fundamental Qiskit components used throughout the book, including:
+This appendix introduces the fundamental Qiskit components used throughout the book, including:
 
-- Circuit construction
 - Quantum and classical registers
+- Quantum circuits
 - Quantum measurements
-- Statevector and histogram visualization
-- Ideal simulation with **AerSimulator**
-- Backend-aware simulation with **GenericBackendV2**
+- Circuit visualization
+- Histogram visualization
+- Statevector visualization
+- Ideal simulation using **AerSimulator**
+- Backend-aware simulation using **GenericBackendV2**
 - Matrix Product State (MPS) simulation
-- Basic examples for learning and experimentation
+- Reusable programming examples
 
-This appendix provides the programming foundations required for the remainder of the book.
+It provides the programming foundations required for the remainder of the book.
 
 ---
 
 ## Appendix B – Qiskit Implementations
 
-Contains the complete Qiskit implementations referenced throughout the chapters.
+This appendix contains the complete Qiskit implementations referenced throughout the book.
 
-The notebooks reproduce the quantum circuits presented in the book, including:
+The notebooks reproduce the quantum circuits presented in the chapters, including:
 
 - Quantum gates
 - Gate decompositions
 - Quantum arithmetic circuits
 - Quantum Fourier Transform (QFT)
-- Deutsch and Deutsch–Jozsa algorithms
+- Deutsch's algorithm
+- Deutsch–Jozsa algorithm
 - Grover's search algorithm
-- Shor's algorithm
+- Shor's factoring algorithm
 - Quantum teleportation
-- Dense coding
+- Quantum dense coding
 - Enhanced quantum dense coding
 - Quantum walks
-- Other representative examples discussed in the text
+- Additional representative examples discussed in the text
 
 Each notebook is self-contained and can be executed independently.
 
@@ -60,50 +63,64 @@ Each notebook is self-contained and can be executed independently.
 
 ## Appendix C – Python Simulations and Repository Access
 
-Contains the Python simulations supporting the numerical examples presented throughout the book.
+This appendix contains the Python simulations supporting the examples presented throughout the book.
 
-This appendix also provides:
+It also provides:
 
 - Repository information
 - QR code for direct access
 - Download instructions
-- Version information
 - Software requirements
+- Version information
 
-The directory structure follows the organization of the book, allowing readers to locate each notebook easily.
+The repository structure follows the organization of the book, allowing readers to locate every notebook quickly and reproduce the presented results.
 
 ---
 
 # ⚙️ Requirements
 
-The notebooks were developed and validated using:
+The notebooks were **developed, tested, and validated** using:
 
 - Python **3.13.2**
-- **Qiskit 2.5**
+- **Qiskit 2.5.0**
 - Qiskit Aer
 - Qiskit IBM Runtime
 - Jupyter Notebook
 
-Install the required packages using:
+## Installation
+
+### Latest version (recommended)
 
 ```bash
-python -m pip install --upgrade \
-    "qiskit[visualization]>=2.5,<2.6" \
+python -m pip install -U \
+    qiskit \
     qiskit-aer \
     qiskit-ibm-runtime \
+    "qiskit[visualization]" \
     jupyter
 ```
 
-To verify the installed versions:
+### Version used throughout the book (Qiskit 2.5.0)
+
+```bash
+python -m pip install \
+    qiskit==2.5.0 \
+    qiskit-aer \
+    qiskit-ibm-runtime \
+    "qiskit[visualization]" \
+    jupyter
+```
+
+### Verify the installed version
 
 ```bash
 python -c "import qiskit; print('Qiskit:', qiskit.__version__)"
 python -c "import qiskit_aer; print('Qiskit Aer:', qiskit_aer.__version__)"
 ```
 
-The notebooks were validated using **Qiskit 2.5**.
+The notebooks were developed, tested, and validated using **Qiskit 2.5.0**.
 
-Since IBM Quantum and Qiskit continue to evolve, minor API or backend changes may occur after publication. Updated versions of the notebooks will be maintained in this repository whenever appropriate.
+Since IBM Quantum services and Qiskit continue to evolve, minor API or backend changes may occur after publication. Whenever appropriate, updated versions of the notebooks will be made available through this repository.
 
 ---
 
