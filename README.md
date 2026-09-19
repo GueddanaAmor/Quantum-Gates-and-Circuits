@@ -31,6 +31,8 @@ This appendix introduces the fundamental Qiskit components used throughout the b
 - Ideal simulation using **AerSimulator**
 - Backend-aware simulation using **GenericBackendV2**
 - Matrix Product State (MPS) simulation
+- IBM Quantum account configuration
+- Circuit execution on IBM Quantum hardware
 - Reusable programming examples
 
 It provides the programming foundations required for the remainder of the book.
@@ -39,25 +41,22 @@ It provides the programming foundations required for the remainder of the book.
 
 ## Appendix B – Qiskit Implementations
 
-This appendix contains the complete Qiskit implementations referenced throughout the book.
+This appendix contains the Qiskit implementations referenced throughout the book.
 
-The notebooks reproduce the quantum circuits presented in the chapters, including:
+The notebooks provide the Qiskit implementations of selected examples presented throughout the book, including:
 
-- Quantum gates
-- Gate decompositions
+- Quantum gates and gate decompositions
 - Quantum arithmetic circuits
-- Quantum Fourier Transform (QFT)
 - Deutsch's algorithm
 - Deutsch–Jozsa algorithm
 - Grover's search algorithm
+- Quantum Fourier Transform (QFT)
 - Shor's factoring algorithm
+- Quantum walks
 - Quantum teleportation
 - Quantum dense coding
 - Enhanced quantum dense coding
-- Quantum walks
-- Additional representative examples discussed in the text
-
-Each notebook is self-contained and can be executed independently.
+- Additional quantum circuits and examples presented in the chapters
 
 ---
 
@@ -82,9 +81,9 @@ The repository structure follows the organization of the book, allowing readers 
 The notebooks were **developed, tested, and validated** using:
 
 - Python **3.13.2**
-- **Qiskit 2.5.0**
-- Qiskit Aer
-- Qiskit IBM Runtime
+- **Qiskit 2.5.2**
+- **Qiskit Aer 0.17.2**
+- **Qiskit IBM Runtime 0.49.0**
 - Jupyter Notebook
 
 ## Installation
@@ -100,25 +99,26 @@ python -m pip install -U \
     jupyter
 ```
 
-### Version used throughout the book (Qiskit 2.5.0)
+### Versions used throughout the book
 
 ```bash
 python -m pip install \
-    qiskit==2.5.0 \
-    qiskit-aer \
-    qiskit-ibm-runtime \
+    qiskit==2.5.2 \
+    qiskit-aer==0.17.2 \
+    qiskit-ibm-runtime==0.49.0 \
     "qiskit[visualization]" \
     jupyter
 ```
 
-### Verify the installed version
+### Verify the installed versions
 
 ```bash
 python -c "import qiskit; print('Qiskit:', qiskit.__version__)"
 python -c "import qiskit_aer; print('Qiskit Aer:', qiskit_aer.__version__)"
+python -c "import qiskit_ibm_runtime; print('Qiskit IBM Runtime:', qiskit_ibm_runtime.__version__)"
 ```
 
-The notebooks were developed, tested, and validated using **Qiskit 2.5.0**.
+The notebooks were developed, tested, and validated using **Python 3.13.2, Qiskit 2.5.2, Qiskit Aer 0.17.2, and Qiskit IBM Runtime 0.49.0**.
 
 Since IBM Quantum services and Qiskit continue to evolve, minor API or backend changes may occur after publication. Whenever appropriate, updated versions of the notebooks will be made available through this repository.
 
