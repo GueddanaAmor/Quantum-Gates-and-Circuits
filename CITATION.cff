@@ -7,33 +7,32 @@ title: "Quantum Gates and Circuits: An Introduction"
 type: software
 
 authors:
-  - family-names: Gueddana
-    given-names: Amor
-  - family-names: Lakshminarayanan
-    given-names: Vasudevan
+
+* family-names: Gueddana
+  given-names: Amor
+* family-names: Lakshminarayanan
+  given-names: Vasudevan
 
 repository-code: "https://github.com/GueddanaAmor/Quantum-Gates-and-Circuits"
 
 license: MIT
 
-date-released: 2026-xx-xx
-
 preferred-citation:
-  type: book
-  title: "Quantum Gates and Circuits: An Introduction"
+type: book
+title: "Quantum Gates and Circuits: An Introduction"
 
-  authors:
-    - family-names: Gueddana
-      given-names: Amor
-    - family-names: Lakshminarayanan
-      given-names: Vasudevan
+authors:
+- family-names: Gueddana
+given-names: Amor
+- family-names: Lakshminarayanan
+given-names: Vasudevan
 
-  publisher:
-    name: SPIE Press
+publisher: "SPIE Press"
 
-  year: 2026
+year: 2026
 
-  # Uncomment these once available
+# Add DOI and ISBN once assigned by SPIE Press.
 
-  # doi: "10.xxxx/xxxxxxxx"
-  # isbn: "978-1-5106-xxxx-x"
+# doi: "10.xxxx/xxxxxxxx"
+
+# isbn: "978-1-5106-xxxx-x"
