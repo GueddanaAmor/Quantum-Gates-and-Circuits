@@ -138,6 +138,19 @@ git clone https://github.com/GueddanaAmor/Quantum-Gates-and-Circuits.git
 
 ---
 
+# 📖 Book Information
+
+**Amor Gueddana and Vasudevan Lakshminarayanan,  
+_Quantum Gates and Circuits: An Introduction_,  
+SPIE Press, Bellingham, Washington (2026).**
+
+- Paperback ISBN: **9781510695252**
+- PDF ISBN: **9781510695269**
+- EPUB ISBN: **9781510695276**
+- LCCN: **2025042779**
+
+---
+
 # 📄 License
 
 This project is distributed under the **MIT License**.
