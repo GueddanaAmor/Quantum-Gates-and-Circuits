@@ -1,10 +1,11 @@
+
 <div align="center">
 
-# Quantum Gates and Circuits: An Introduction
+# Quantum Logic Gates and Circuits: An Introduction
 
 This repository contains the Jupyter notebooks and Python simulations accompanying the book
 
-**_Quantum Gates and Circuits: An Introduction_**
+**_Quantum Logic Gates and Circuits: An Introduction_**
 
 by **Dr. Amor Gueddana** and **Prof. Vasudevan Lakshminarayanan**,
 
@@ -41,38 +42,28 @@ It provides the programming foundations required for the remainder of the book.
 
 ## Appendix B – Qiskit Implementations
 
-This appendix contains the Qiskit implementations referenced throughout the book.
+This appendix provides Jupyter notebooks corresponding to selected examples and case studies discussed in the chapters.
 
-The notebooks provide the Qiskit implementations of selected examples presented throughout the book, including:
+The included implementations cover:
 
-- Quantum gates and gate decompositions
-- Quantum arithmetic circuits
-- Deutsch's algorithm
-- Deutsch–Jozsa algorithm
-- Grover's search algorithm
-- Quantum Fourier Transform (QFT)
-- Shor's factoring algorithm
-- Quantum walks
-- Quantum teleportation
-- Quantum dense coding
-- Enhanced quantum dense coding
-- Additional quantum circuits and examples presented in the chapters
+- Quantum multiplication by binary shifts (Chapter 5, Example 13)
+- Deutsch–Jozsa algorithm for a constant function (Chapter 7, Example 2)
+- Grover's search algorithm (Chapter 8, Case Study)
+- Two-dimensional quantum walks (Chapter 9, Example 5)
+- Quantum Fourier Transform (QFT) and inverse QFT (Chapter 10, Example 4)
+- Enhanced quantum dense coding (Chapter 12, Example 3)
+
+These notebooks allow readers to construct, visualize, and simulate the corresponding quantum circuits.
 
 ---
 
 ## Appendix C – Python Simulations and Repository Access
 
-This appendix contains the Python simulations supporting the examples presented throughout the book.
+This appendix introduces the numerical simulations supporting the examples and quantum circuits presented throughout the book.
 
-It also provides:
+The notebook **Simulations.ipynb** contains the numerical simulations, while this repository also provides the associated Jupyter notebooks, source code, and supplementary materials.
 
-- Repository information
-- QR code for direct access
-- Download instructions
-- Software requirements
-- Version information
-
-The repository structure follows the organization of the book, allowing readers to locate every notebook quickly and reproduce the presented results.
+Appendix C provides the repository link and a QR code for direct access.
 
 ---
 
@@ -118,8 +109,6 @@ python -c "import qiskit_aer; print('Qiskit Aer:', qiskit_aer.__version__)"
 python -c "import qiskit_ibm_runtime; print('Qiskit IBM Runtime:', qiskit_ibm_runtime.__version__)"
 ```
 
-The notebooks were developed, tested, and validated using **Python 3.13.2, Qiskit 2.5.2, Qiskit Aer 0.17.2, and Qiskit IBM Runtime 0.49.0**.
-
 Since IBM Quantum services and Qiskit continue to evolve, minor API or backend changes may occur after publication. Whenever appropriate, updated versions of the notebooks will be made available through this repository.
 
 ---
@@ -141,23 +130,30 @@ git clone https://github.com/GueddanaAmor/Quantum-Gates-and-Circuits.git
 # 📖 Book Information
 
 **Amor Gueddana and Vasudevan Lakshminarayanan,  
-_Quantum Gates and Circuits: An Introduction_,  
+_Quantum Logic Gates and Circuits: An Introduction_,  
 SPIE Press, Bellingham, Washington (2026).**
 
 - Paperback ISBN: **9781510695252**
 - PDF ISBN: **9781510695269**
 - EPUB ISBN: **9781510695276**
 - LCCN: **2025042779**
+- SPIE book identifier: **PM401**
 
 ---
 
-# 📄 License
+# 📄 License and Copyright
 
-This project is distributed under the **MIT License**.
+The original software and associated documentation in this repository are distributed under the **MIT License**, subject to the authors' rights to license these materials.
 
-You are free to use, copy, modify, merge, publish, distribute, sublicense, and/or redistribute the source code, provided that the original copyright notice and license are retained.
+You may use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the licensed software, provided that the original copyright notice and license are retained.
 
 See the [LICENSE](LICENSE) file for complete details.
+
+The accompanying book, **_Quantum Logic Gates and Circuits: An Introduction_**, is published by SPIE Press.
+
+**Book copyright © 2026 Society of Photo-Optical Instrumentation Engineers (SPIE). All rights reserved.**
+
+The MIT License for the repository does not grant permission to reproduce or distribute copyrighted material from the published book.
 
 ---
 
@@ -165,7 +161,7 @@ See the [LICENSE](LICENSE) file for complete details.
 
 This repository accompanies the book
 
-**_Quantum Gates and Circuits: An Introduction_**
+**_Quantum Logic Gates and Circuits: An Introduction_**
 
 to be published by **SPIE Press (2026)**.
 
