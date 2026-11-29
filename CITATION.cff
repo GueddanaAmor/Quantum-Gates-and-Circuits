@@ -1,4 +1,6 @@
 
+# Last verified: November 29, 2026
+
 cff-version: 1.2.0
 
 message: "If you use the notebooks or simulations in this repository, please cite the accompanying book."
@@ -28,5 +30,11 @@ preferred-citation:
       given-names: Vasudevan
 
   publisher: "SPIE Press"
+  location: "Bellingham, Washington, USA"
   year: 2026
   isbn: "9781510695252"
+
+  identifiers:
+    - type: url
+      value: "https://lccn.loc.gov/2025042779"
+      description: "Library of Congress Cataloging-in-Publication record"
